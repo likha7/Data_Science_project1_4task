@@ -1,0 +1,13 @@
+         1178066 function calls (1143391 primitive calls) in 13.237 seconds
+
+   Ordered by: cumulative time
+   List reduced from 3851 to 5 due to restriction <5>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      668    0.003    0.000   22.297    0.033 /opt/homebrew/Cellar/python@3.14/3.14.2_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py:1966(_run_once)
+        1    0.000    0.000   13.020   13.020 /Users/sai_jonov/Desktop/test/ex04/financial_enhanced.py:86(get_financial_data)
+      814    0.001    0.000   11.220    0.014 /opt/homebrew/Cellar/python@3.14/3.14.2_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py:92(_run)
+        1    0.000    0.000   11.151   11.151 /Users/sai_jonov/Desktop/test/ex04/financial_enhanced.py:44(_get_html)
+        1    0.000    0.000   11.151   11.151 /Users/sai_jonov/Desktop/test/venv/lib/python3.14/site-packages/playwright/sync_api/_context_manager.py:86(__exit__)
+
+
